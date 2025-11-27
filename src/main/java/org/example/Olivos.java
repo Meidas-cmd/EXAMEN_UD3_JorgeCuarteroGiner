@@ -17,16 +17,16 @@ public class Olivos {
         int num2 = 0;
         int pos1 = 0;
         int pos2=0;
-/*
+
         System.out.println("********* BIENVENIDO AL OLIVOMETRO *********");
         System.out.println("Introduce el tamaño del bancal...");
         System.out.println("Ancho:");
-        int ancho = entrada.nextInt();
+        //int ancho = entrada.nextInt();
         System.out.println("Largo:");
-        int largo = entrada.nextInt();
-*/
+        //int largo = entrada.nextInt();
+
         //String matriz[][] = new String[largo][ancho];
-        String matriz[][] = {{"1","2"},{"3","4"}};
+        String matriz[][] = {{"40","17"},{"50","32"}};
         /*entrada.nextLine();
 
             System.out.println("Introduce (por hileras) los kg por árbol de tu bancal:");
